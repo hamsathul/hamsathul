@@ -13,7 +13,7 @@
 
 ## 🚀 About Me
 
-Solutions Architect & Full Stack Developer with over **8 years of experience** designing and implementing scalable technological solutions. Specialized in transforming complex business requirements into robust technical architectures, with expertise spanning AI platforms, cloud-native systems, and enterprise-level software development.
+Solutions Architect & Full Stack Developer with over **18 years of experience** designing and implementing scalable technological solutions. Specialized in transforming complex business requirements into robust technical architectures, with expertise spanning AI platforms, cloud-native systems, and enterprise-level software development.
 
 I specialize in:
 - 🏗️ **Architecting AI platforms** and enterprise-level solutions
